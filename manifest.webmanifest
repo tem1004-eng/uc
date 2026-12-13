@@ -1,0 +1,14 @@
+{
+  "name": "우쿨렐레 코드표 & 튜닝기",
+  "short_name": "우쿨렐레",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d110f",
+  "theme_color": "#0d110f",
+  "lang": "ko",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
